@@ -22,3 +22,6 @@ env/
 .vscode/
 .idea/
 .DS_Store
+
+# Local AI-assistant guide (kept out of the public repo)
+CLAUDE.md
