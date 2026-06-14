@@ -12,7 +12,7 @@ to move. **Order Flow Imbalance (OFI)** (Cont, Kukanov & Stoikov, 2014) captures
 that pressure and is known to explain a large share of next-tick price changes.
 This project builds a limit order book with a *known* ground truth, computes OFI,
 and shows it predicts short-horizon returns — scored with the leakage-free
-[`signal-backtester`](../signal-backtester).
+[`signal-backtester`](https://github.com/tejeshvenkat/signal-backtester).
 
 ---
 
@@ -84,10 +84,10 @@ truth. The OFI definition and the evaluation transfer directly to real L1/L2 fee
 
 ## Part of a four-project quant-research suite
 
-1. **signal-backtester** — leakage-free backtesting & evaluation core.
-2. **ml-alpha-pipeline** — ML signal research on top of it.
-3. **numerics-from-scratch** — linear algebra / optimisation / ODE-SDE by hand.
-4. **microstructure-alpha** — this repo: order-flow-imbalance prediction.
+1. [signal-backtester](https://github.com/tejeshvenkat/signal-backtester) — leakage-free backtesting & evaluation core.
+2. [ml-alpha-pipeline](https://github.com/tejeshvenkat/ml-alpha-pipeline) — ML signal research on top of it.
+3. [numerics-from-scratch](https://github.com/tejeshvenkat/numerics-from-scratch) — linear algebra / optimisation / ODE-SDE by hand.
+4. [microstructure-alpha](https://github.com/tejeshvenkat/microstructure-alpha) — this repo: order-flow-imbalance prediction.
 
 ## References
 
